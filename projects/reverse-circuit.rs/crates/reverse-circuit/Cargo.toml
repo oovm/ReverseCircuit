@@ -1,0 +1,11 @@
+[package]
+name = "reverse-circuit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+reverse-circuit-types.workspace = true
+
+[lib]
+path = "src/lib.rs"

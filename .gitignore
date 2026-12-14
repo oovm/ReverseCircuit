@@ -12,3 +12,11 @@ time-travel.*
 # Rust
 target/
 Cargo.lock
+
+# TypeScript
+node_modules/
+dist/
+.tsbuildinfo
+
+# Lean
+projects/reverse-circuit.lean/reverse-circuit/.lake/

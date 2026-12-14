@@ -1,11 +1,6 @@
 [workspace]
-members = ["projects/*"]
-default-members = [
-    "projects/resistor",
-]
-exclude = [
-    "projects/.DS_Store",
-]
+members = ["projects/reverse-circuit.rs/crates/*"]
+default-members = ["projects/reverse-circuit.rs/crates/reverse-circuit"]
 
 [profile.release]
 lto = true
