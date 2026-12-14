@@ -1,3 +1,4 @@
 import ReverseCircuit.Basic
 import ReverseCircuit.Strategy
 import ReverseCircuit.FourCells
+import ReverseCircuit.RowQueries
