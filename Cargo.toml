@@ -1,6 +1,15 @@
 [workspace]
 members = ["projects/reverse-circuit.rs/crates/*"]
 default-members = ["projects/reverse-circuit.rs/crates/reverse-circuit"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+
+[workspace.dependencies]
+reverse-circuit-types = { path = "projects/reverse-circuit.rs/crates/reverse-circuit-types" }
 
 [profile.release]
 lto = true
